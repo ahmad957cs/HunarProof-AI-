@@ -1,0 +1,5 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-[#F7F9FC] text-navy font-sans antialiased; }
+::selection { background:#CCFBF1; }
+input,select,textarea { outline:none; }
+.focus-ring:focus-visible { box-shadow:0 0 0 3px rgba(13,148,136,.35); }

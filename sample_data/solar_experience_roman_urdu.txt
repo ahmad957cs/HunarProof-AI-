@@ -1,0 +1,17 @@
+SYNTHETIC SAMPLE - invented for demonstration, not a real person or project.
+Roman Urdu sample (Urdu written in Latin script).
+
+Main pichlay paanch saal se solar panel laganay ka kaam kar raha hoon. Aakhri
+kaam mein maine aik ghar ki chhat par 3kW ka solar system lagaya. Pehlay maine
+chhat ka jaiza liya aur dekha ke saaya kahan parta hai, phir structure lagaya
+aur chhay solar panel mazbooti se fit kiye.
+
+Us ke baad maine panelon ki wiring ki, DC cable conduit mein daali, aur hybrid
+inverter aur battery connect ki. Earthing ke liye copper rod zameen mein lagaya
+aur tamam taaron ko theek tarah se check kiya. Multimeter se har string ki
+voltage aur polarity test ki, phir inverter on karke load par system chalaya.
+
+Safety ke liye maine chhat par harness pehna, dastanay istamaal kiye, aur
+distribution board par kaam se pehlay main supply band kar di. Aakhir mein
+ghar walon ko samjhaya ke system kaisay check karna hai aur panel saaf kaisay
+rakhnay hain.

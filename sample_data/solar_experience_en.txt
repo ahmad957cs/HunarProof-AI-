@@ -1,0 +1,21 @@
+SYNTHETIC SAMPLE - invented for demonstration, not a real person or project.
+
+I have worked as a solar PV installer for about six years. In my most recent
+job I installed a 5kW rooftop solar system on a two-storey house. First I
+surveyed the roof, checked the shading from nearby buildings, and planned the
+panel layout. I mounted the galvanised steel structure, fixed the mounting
+rails, and secured ten solar panels with clamps, making sure the tilt angle
+and row spacing were correct.
+
+After mounting, I connected the panels in series strings, ran DC cables in
+conduit, and wired the hybrid inverter and the distribution board. I installed
+DC and AC circuit breakers, a surge protection device, and proper earthing
+with a copper earth rod. Using a multimeter I tested voltage and polarity of
+each string before connecting the inverter, and checked insulation and
+continuity of the earthing.
+
+For safety I used a harness on the roof, insulated gloves, and safety shoes,
+and I switched off the main supply before working on the distribution board.
+Finally I configured the inverter settings, tested the system under load,
+showed the homeowner how to read the generation display, and explained basic
+panel cleaning and maintenance.

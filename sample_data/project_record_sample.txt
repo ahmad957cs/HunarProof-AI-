@@ -1,0 +1,37 @@
+SYNTHETIC SAMPLE - invented for demonstration, not a real person or project.
+
+PROJECT RECORD (sample)
+
+Project type:      Rooftop solar PV installation, residential
+System size:       5kW hybrid (grid + battery backup)
+Location:          Demo City (fictional)
+Duration:          2 days
+My role:           Lead installer, assisted by one helper
+
+Work performed:
+- Site survey: roof measurement, shading check, load estimation
+- Mounting structure fabrication and installation (galvanised steel)
+- 10 x PV modules mounted, clamped, tilt and spacing verified
+- DC string wiring in conduit; MC4 connectors crimped and tested
+- Hybrid inverter installed and configured (charge settings, backup priority)
+- Battery bank connected with DC breaker and correct cable sizing
+- Distribution board work: AC breaker, changeover, surge protection device
+- Earthing: copper earth rod, continuity tested
+
+Tests recorded:
+- Open-circuit voltage per string: within expected range
+- Polarity check: correct on all strings
+- Earth continuity: passed
+- System run under household load: stable, inverter display normal
+
+Safety measures:
+- Harness and anchor point used on roof
+- Insulated gloves and tools for electrical work
+- Main supply isolated before distribution board work
+
+Handover:
+- Homeowner briefed on display readings, cleaning, and basic fault checks
+- Warranty cards and manuals handed over (sample - no real documents)
+
+Notes: This record is a format example only. It is not evidence of real work
+and must not be presented as such.
